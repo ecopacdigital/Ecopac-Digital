@@ -118,7 +118,7 @@ jobs:
       # Version fija y no `latest` (issue #422). Al subirla, cambiarla tambien en supabase.yml y
       # en verificar-despliegue.yml.
       - name: Instalar Supabase CLI
-        uses: supabase/setup-cli@46f7f98c7f948ad727d22c1e67fab04c223a0520 # v3
+        uses: supabase/setup-cli@689adcfb80d947100a1eab127289b97d1fb07b13 # v3
         with:
           version: 2.115.0
 
