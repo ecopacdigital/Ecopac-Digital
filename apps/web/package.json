@@ -13,14 +13,14 @@
   "dependencies": {
     "@ecopac/shared": "*",
     "@ecopac/ui-tokens": "*",
-    "@supabase/supabase-js": "^2.112.2",
-    "bootstrap": "^5.3.8",
+    "@supabase/supabase-js": "^2.119.2",
+    "bootstrap": "^5.3.9",
     "leaflet": "^1.9.4",
-    "lucide-react": "^1.46.0",
-    "react": "^19.2.8",
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
     "react-bootstrap": "^2.10.10",
-    "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.2"
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.1",
